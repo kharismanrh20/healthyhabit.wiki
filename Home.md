@@ -1,4 +1,4 @@
-Roadmap pengerjaan personal project selama 7 pekan
+## Roadmap
 1. pengerjaan halaman login dan register
 2. pengerjaan dashboard
 3. pengerjaan halaman tips sehat
@@ -7,4 +7,3 @@ Roadmap pengerjaan personal project selama 7 pekan
 6. melanjutkan pengerjaan tips diet sehat
 7. pengerjaan halaman catatanku
 
-Prototype HealthyHabit
