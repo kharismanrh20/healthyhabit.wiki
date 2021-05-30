@@ -8,3 +8,5 @@
 7. pengerjaan halaman catatanku
 
 ## Prototype
+![](https://github.com/kharismanrh20/healthyhabit/blob/main/wiki_images/login.jpg)
+![](https://github.com/kharismanrh20/healthyhabit/blob/main/wiki_images/healthyhabit.jpg)
