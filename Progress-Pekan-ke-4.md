@@ -1,1 +1,1 @@
-membuat halaman tips sehat, tips diet sehat dan catatanku 
+pengaturan layout halaman tips sehat, tips diet sehat dan catatanku 
