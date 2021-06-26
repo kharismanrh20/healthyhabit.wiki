@@ -1,0 +1,1 @@
+melanjutkan progress pekan ke-4 (mengerjakan halaman catatanku).
